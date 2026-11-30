@@ -1623,28 +1623,23 @@
   "playerPingFeature.textShadow": "outline",
   "playerPingFeature.userEnabled": true,
   "playerViewerFeature.userEnabled": true,
-  "powderSpecialBarOverlayFeature.powderSpecialBarOverlay.barTexture": "a",
   "powderSpecialBarOverlayFeature.powderSpecialBarOverlay.enabledTemplate": "",
-  "powderSpecialBarOverlayFeature.powderSpecialBarOverlay.flip": false,
-  "powderSpecialBarOverlayFeature.powderSpecialBarOverlay.hideIfNoCharge": true,
   "powderSpecialBarOverlayFeature.powderSpecialBarOverlay.horizontalAlignmentOverride": null,
-  "powderSpecialBarOverlayFeature.powderSpecialBarOverlay.onlyIfWeaponHeld": false,
   "powderSpecialBarOverlayFeature.powderSpecialBarOverlay.placementLocked": false,
   "powderSpecialBarOverlayFeature.powderSpecialBarOverlay.position": {
-    "verticalOffset": -30.0,
-    "horizontalOffset": 150.0,
-    "verticalAlignment": "bottom",
+    "verticalOffset": 5.0,
+    "horizontalOffset": 0.0,
+    "verticalAlignment": "middle",
     "horizontalAlignment": "center",
-    "anchorSection": "bottomMiddle"
+    "anchorSection": "middle"
   },
   "powderSpecialBarOverlayFeature.powderSpecialBarOverlay.renderElement": "actionBar",
   "powderSpecialBarOverlayFeature.powderSpecialBarOverlay.renderOrder": 4,
-  "powderSpecialBarOverlayFeature.powderSpecialBarOverlay.shouldDisplayOriginal": true,
+  "powderSpecialBarOverlayFeature.powderSpecialBarOverlay.shouldDisplayOriginal": false,
   "powderSpecialBarOverlayFeature.powderSpecialBarOverlay.size": {
-    "width": 81.0,
-    "height": 21.0
+    "width": 12.0,
+    "height": 6.0
   },
-  "powderSpecialBarOverlayFeature.powderSpecialBarOverlay.textShadow": "outline",
   "powderSpecialBarOverlayFeature.powderSpecialBarOverlay.userEnabled": true,
   "powderSpecialBarOverlayFeature.powderSpecialBarOverlay.verticalAlignmentOverride": null,
   "powderSpecialBarOverlayFeature.userEnabled": true,

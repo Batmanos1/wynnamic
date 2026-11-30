@@ -60,6 +60,7 @@
   "mountBankIndexerScale": 1.0,
   "bankFiltersEnabled": true,
   "bankFilterMountFiltersEnabled": true,
+  "tradeMarketDimming": 50,
   "mountCameraEnabled": false,
   "mountCameraScrollZoom": true,
   "mountCameraZoomDistance": 3.0,
