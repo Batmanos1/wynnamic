@@ -37,6 +37,4 @@ Built and tuned on modest laptop hardware to prove Wynncraft can run smoothly wi
 
 ```text
 LICENSE # CC BY-NC-ND 4.0 terms  
-WunNamic 1.x.x-xx
-├── overrides/            # Custom FancyMenu layouts, UI assets & tuned mod configs
-└── modrinth.index.json   # Modrinth pack manifest & dependency hashes
+WunNamic 1.x.x-xx.mrpack
