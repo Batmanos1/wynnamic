@@ -36,5 +36,6 @@ Built and tuned on modest laptop hardware to prove Wynncraft can run smoothly wi
 ### ⟡ Modpack Structure & License
 
 ```text
-LICENSE # CC BY-NC-ND 4.0 terms  
+LICENSE # CC BY-NC-ND 4.0 terms
+README.md
 WunNamic 1.x.x-xx.mrpack
